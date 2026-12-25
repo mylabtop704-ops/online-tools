@@ -1,0 +1,72 @@
+{
+  "site": {
+    "name": "Odda",
+    "tagline": "All your everyday tools in one place"
+  },
+  "hero": {
+    "badge": "Free.No sign.On your device",
+    "titleStart": "All your everyday tools in",
+    "tiltleHighlight": "one palace",
+    "description": "Convert files.resize images. create Qr code and edit photos right tour browser"
+  },
+  "search": {
+    "label": "Search for a Tool",
+    "placeholder": "Search for a tool ...e.g .convert, Qr, compress",
+    "button": "Search",
+    "categories": {
+      "all": "All",
+      "images": "Images",
+      "files": "Files",
+      "qr": "Qr"
+    }
+  },
+  "tryTool": {
+    "title": "Try it without leaving the page   ",
+    "subtitle": "pick a tool . drop your file .get the result",
+    "tabs": {
+      "convert": "Convert Foramts ",
+      "resize": "resize",
+      "qr": "Qr",
+      "edit": "Edit images "
+    }
+  },
+  "formats": {
+    "title": "Support Formates "
+  },
+  "heroVisual": {
+    "qrTitle": "QR generator",
+    "download": "Download PNG",
+    "resizeTitle": "Resize",
+    "sizeSaved": "File size: about 60% smaller"
+  },
+  "navigation": {
+    "home": "Home",
+    "tools": "Tools",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "about": "About",
+    "contact": "Contact",
+    "switchLanguage": "العربية"
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies",
+    "contact": "Contact"
+  },
+  "pages": {
+    "home": "Home",
+    "tools": "Tools",
+    "toolDetail": "Tool: {slug}",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "toolSuggest": "Suggest a tool",
+    "blog": "Blog",
+    "blogDetail": "Blog post: {slug}",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies",
+    "notFound": "Page not found"
+  }
+}

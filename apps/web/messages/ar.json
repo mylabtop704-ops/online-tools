@@ -1,0 +1,72 @@
+{
+  "site": {
+    "name": "عُدّة",
+    "tagline": "كل أدواتك اليومية في مكان واحد"
+  },
+  "hero": {
+    "badge": "مجاني .بدون تسجيل.على جهازك",
+    "titleStart": "كل ادواتك اليوميه في",
+    "titleHighlight": "مكان واحد",
+    "description": "انشئ رموز.غير ابعاد الصور.حول الملفات وعدل صورك مباشره من المتصفح Qr"
+  },
+  "search": {
+    "label": "ابحث عن اداة",
+    "placeholder": "ابحث عن اداه مثلا...,ضغط,  Qr,تحويل",
+    "button": "بحث",
+    "categories": {
+      "all": "الكل",
+      "images": "الصور",
+      "files": "الملفات",
+      "qr": "Qr"
+    }
+  },
+  "tryTool": {
+    "titel": "جرب بدون مغادرة الصفحه",
+    "subtitle": "اختر اداة . اسحب ملفك . احصل على النتيجه",
+    "tabs": {
+      "convert": "تحويل الصيغ",
+      "resize": "تغيير الدقة",
+      "qr": "Qr",
+      "edit": "تعديل الصور"
+    }
+  },
+  "formats": {
+    "title": "الصيغ المدعومة"
+  },
+  "heroVisual": {
+    "qrTitle": "مولّد QR",
+    "download": "تحميل PNG",
+    "resizeTitle": "تغيير الدقة",
+    "sizeSaved": "حجم الملف: أقل بـ ٦٠٪ تقريبًا"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "tools": "الأدوات",
+    "pricing": "الأسعار",
+    "blog": "المدونة",
+    "about": "من نحن",
+    "contact": "تواصل معنا",
+    "switchLanguage": "English"
+  },
+  "footer": {
+    "privacy": "الخصوصية",
+    "terms": "الشروط",
+    "cookies": "ملفات تعريف الارتباط",
+    "contact": "تواصل معنا"
+  },
+  "pages": {
+    "home": "الرئيسية",
+    "tools": "الأدوات",
+    "toolDetail": "الأداة: {slug}",
+    "pricing": "الأسعار",
+    "about": "من نحن",
+    "contact": "تواصل معنا",
+    "toolSuggest": "اقترح أداة",
+    "blog": "المدونة",
+    "blogDetail": "مقال المدونة: {slug}",
+    "privacy": "الخصوصية",
+    "terms": "الشروط",
+    "cookies": "ملفات تعريف الارتباط",
+    "notFound": "الصفحة غير موجودة"
+  }
+}
